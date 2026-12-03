@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رياض الساعة الواقفة</title>
+<meta name="description" content="قصة تفاعلية من فاس. الرجل يموت مهما اخترت. ما بعد ذلك بيدك.">
+<meta name="author" content="المهدي وهبي">
+<meta name="theme-color" content="#0a1226">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+<div id="art" aria-hidden="true"></div>
+<canvas id="rain" aria-hidden="true"></canvas>
+
+<main id="home" class="screen">
+  <h1>رياض<br>الساعة الواقفة</h1>
+  <p class="sub">قصة من فاس، تُكتب باختياراتك</p>
+  <nav class="menu">
+    <button id="bContinue" hidden>أكمل من حيث توقفت</button>
+    <button id="bNew">ابدأ الحكاية</button>
+    <button id="bTreeHome" hidden>شجرة المسارات</button>
+  </nav>
+  <p class="foot">سبعة فصول وثماني نهايات. الأفضل بالسماعات.<br>تأليف وتطوير: المهدي وهبي</p>
+</main>
+
+<main id="read" class="screen" hidden>
+  <header>
+    <button id="bHome" aria-label="الرئيسية">الرئيسية</button>
+    <span class="sp"></span>
+    <button id="bPlus" class="sz" aria-label="كبّر الكتابة">أ+</button>
+    <button id="bMinus" class="sz" aria-label="صغّر الكتابة">أ−</button>
+    <button id="bNotes">الدفتر</button>
+    <button id="bTree">الشجرة</button>
+    <button id="bSet">الإعدادات</button>
+  </header>
+  <article id="page">
+    <p id="chap"></p>
+    <h2 id="title" tabindex="-1"></h2>
+    <div id="recap" hidden></div>
+    <div id="text" aria-live="polite"></div>
+    <button id="more" hidden>تابع</button>
+    <div id="timer" hidden><i></i></div>
+    <div id="choices"></div>
+  </article>
+</main>
+
+<div id="mem" role="status"></div>
+
+<dialog id="dlg">
+  <div class="dhead"><h3 id="dTitle"></h3><button id="dClose">إغلاق</button></div>
+  <div id="dBody"></div>
+</dialog>
+
+<script src="story/chapter1.js?v=4"></script>
+<script src="story/lib.js?v=4"></script>
+<script src="story/chapter2.js?v=4"></script>
+<script src="story/chapter3.js?v=4"></script>
+<script src="story/chapter4.js?v=4"></script>
+<script src="story/chapter5.js?v=4"></script>
+<script src="story/chapter6.js?v=4"></script>
+<script src="story/chapter7.js?v=4"></script>
+<script src="art.js?v=3"></script>
+<script src="sound.js?v=1"></script>
+<script src="game.js?v=7"></script>
+</body>
+</html>
